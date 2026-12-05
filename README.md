@@ -1,14 +1,19 @@
 # Student Performance Dashboard
 
-This project analyzes student performance data and predicts exam scores based on study hours.
+A beginner data analysis and machine learning project created using Python.
+
+## Project Description
+
+This application analyzes student performance data, generates statistics, visualizes results, and predicts exam scores based on study hours.
 
 ## Features
 
 - Load student data from a CSV file
-- Calculate statistics
-- Identify top-performing students
-- Create visualizations
-- Predict scores using machine learning
+- Calculate average, highest, and lowest scores
+- Display student rankings
+- Identify the top-performing student
+- Create a visualization chart
+- Predict scores using Linear Regression
 
 ## Technologies
 
@@ -17,9 +22,19 @@ This project analyzes student performance data and predicts exam scores based on
 - Matplotlib
 - Scikit-Learn
 
-## What I Learned
+## Example Output
+
+The program generates:
+
+- Student statistics
+- Student ranking table
+- score_chart.png
+- Machine learning predictions
+
+## Learning Outcomes
 
 - Data analysis
 - Data visualization
-- Working with CSV files
-- Machine learning basics
+- CSV file handling
+- Machine learning fundamentals
+- Python programming
